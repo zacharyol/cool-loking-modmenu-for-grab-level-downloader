@@ -1,5 +1,4 @@
-// Mod Menu Bookmarklet for Level Download
-// Paste this code as a bookmarklet (javascript: prefix added when needed)
+
 
 (function() {
   const style = `
